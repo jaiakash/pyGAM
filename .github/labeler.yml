@@ -1,0 +1,19 @@
+core:
+  - changed-files:
+    - any-glob-to-any-file: ['pygam/**', '!pygam/tests/**']
+
+tests:
+  - changed-files:
+    - any-glob-to-any-file: 'pygam/tests/**'
+
+docs:
+  - changed-files:
+    - any-glob-to-any-file: ['docs/**', 'README.md', 'proposal.md']
+
+examples:
+  - changed-files:
+    - any-glob-to-any-file: ['example/**', 'gen_imgs.py']
+
+ci:
+  - changed-files:
+    - any-glob-to-any-file: ['.github/workflows/**', 'pyproject.toml', '.pre-commit-config.yaml']

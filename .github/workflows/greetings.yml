@@ -1,0 +1,33 @@
+name: Contributor Greeting
+
+on:
+  pull_request:
+    types: [opened]
+  issues:
+    types: [opened]
+
+jobs:
+  greeting:
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+      pull-requests: write
+    steps:
+      - uses: actions/first-interaction@v3
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+          issue-message: |
+            Welcome to pyGAM! 🚀
+
+            Thank you for opening an issue. We appreciate your feedback! 
+            We're currently refactoring the library for scikit-learn compatibility.
+
+            Please make sure you've read our [contribution guidelines](https://github.com/dswah/pyGAM#contributing---help-requested).
+          pr-message: |
+            Welcome to pyGAM! 🚀
+
+            Thank you for your contribution. We're currently refactoring to improve compatibility with scikit-learn.
+
+            Please make sure you've read our [contribution guidelines](https://github.com/dswah/pyGAM#contributing---help-requested). 
+
+            We'll review your PR as soon as possible.
